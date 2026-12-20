@@ -1,0 +1,30 @@
+{{ define "main" }}
+{{ $p := .Params }}
+<article class="person">
+  <p class="back"><a href="{{ site.BaseURL }}">← All {{ len site.Data.alumni }} alumni</a></p>
+  <header class="person-head">
+    {{ if eq $p.photo_source "licdn" }}<img class="person-photo" src="{{ $p.photo_url }}" alt="" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'person-photo avatar-initials',textContent:'{{ substr $p.name 0 1 }}'}))">{{ else }}<span class="person-photo avatar-initials" aria-hidden="true">{{ substr $p.name 0 1 }}</span>{{ end }}
+    <div>
+      <h1>{{ $p.name }}{{ if $p.name_inferred }} <span class="badge">surname inferred</span>{{ end }}</h1>
+      <p class="branch">
+        {{ with $p.branch_group }}{{ . }}{{ else }}<span class="muted">branch not recorded</span>{{ end }}
+        {{ if eq $p.branch_source "manual" }}<span class="badge badge-manual">tagged by hand</span>{{ end }}
+      </p>
+      {{ $role := $p.role }}{{ $company := $p.company }}{{ if eq $company "Not stated on the profile" }}{{ $company = "" }}{{ end }}{{ if or $role $company }}<p class="detail">{{ if and $role $company }}{{ $role }} · {{ $company }}{{ else }}{{ $role }}{{ $company }}{{ end }}</p>{{ end }}
+      {{ with $p.location }}<p class="detail muted">{{ . }}</p>{{ end }}
+      {{ with $p.out_of_date_note }}<p class="detail muted stale">{{ . }}</p>{{ end }}
+    </div>
+  </header>
+
+  <p class="person-actions">
+    {{ if $p.profile_url }}<a class="plink" href="{{ $p.profile_url }}" target="_blank" rel="noopener nofollow">Profile on LinkedIn</a>{{ end }}
+    <button type="button" class="share" data-share data-share-title="{{ $p.name }} · JIIT 2001-2005 alumni profiles" data-share-text="{{ with $p.role }}{{ . }}{{ end }}{{ with $p.company }}{{ if and . (ne . "Not stated on the profile") }} · {{ . }}{{ end }}{{ end }}{{ with $p.location }} · {{ . }}{{ end }}"><svg class="share-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="3.6" r="2.1"/><circle cx="4" cy="8" r="2.1"/><circle cx="12" cy="12.4" r="2.1"/><path d="M5.9 6.9 10.1 4.6M5.9 9.1l4.2 2.3"/></g></svg><span>Share</span></button>
+  </p>
+
+  {{ if $p.no_profile }}<p class="note">No LinkedIn profile or photo on record.</p>{{ end }}
+
+  {{ $srcLabel := "LinkedIn" }}{{ $srcURL := $p.profile_url }}
+  {{ if not $p.profile_url }}{{ with index $p.sources 0 }}{{ $srcLabel = .label }}{{ $srcURL = .url }}{{ end }}{{ end }}
+  <p class="person-source">Last updated from {{ if $srcURL }}<a href="{{ $srcURL }}" target="_blank" rel="noopener nofollow">{{ $srcLabel }}</a>{{ else }}{{ $srcLabel }}{{ end }}, {{ (time.AsTime site.Data.meta.updated_iso).Format "January 2006" }}.</p>
+</article>
+{{ end }}
