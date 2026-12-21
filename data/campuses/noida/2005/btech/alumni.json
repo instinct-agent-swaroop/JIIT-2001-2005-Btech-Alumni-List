@@ -105,8 +105,8 @@
   "branch_label": "",
   "branch_group": "",
   "updated_at": "2026-12-21T15:54:38+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Abhishek Santosh Gupta",
@@ -122,7 +122,7 @@
   "photo_url": "",
   "photo_source": "profile-link",
   "no_profile": true,
-  "caveat": "Name match only, on a profile-copy site rather than LinkedIn: that page shows no education block and does not carry the middle name Santosh. What connects him is the name and a first job at Infosys, Pune, from August 2005. The 2005 placement page lists him as placed with Infosys.",
+  "caveat": "Name match only, on a profile-copy site rather than LinkedIn: that page shows no education block and does not carry the middle name Santosh. What connects him is the name and a first job at Infosys, Pune, from August 2005. The 2005 placement page lists him as placed with Infosys. A paper submitted in February 2005 with Prof. Anirban Pathak carries the author line \"A. S. Gupta, A. Pathak\" and a JIIT Sector-62 address. The initials fit him and the address fits the institute, but the paper does not spell the name out, so it supports the affiliation rather than proving the identity.",
   "sources": [
    {
     "label": "JIIT campus placement page, 2005 batch (archived)",
@@ -131,6 +131,10 @@
    {
     "label": "Profile copy on siliconindia",
     "url": "https://www.siliconindia.com/profiles/abhishek-gupta-NL13cQ2z.html"
+   },
+   {
+    "label": "Paper with Prof. Anirban Pathak, February 2005, author line 'A. S. Gupta, A. Pathak' (arXiv)",
+    "url": "https://arxiv.org/abs/quant-ph/0502144"
    }
   ],
   "branch_label": "Information Technology",
@@ -278,8 +282,8 @@
   "branch_label": "",
   "branch_group": "",
   "updated_at": "2026-12-21T15:57:41+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Ajay Dhingra",
@@ -448,15 +452,15 @@
    }
   ],
   "updated_at": "2026-12-21T15:20:02+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Amit Kumar Pandey",
   "name_note": "",
   "name_inferred": false,
-  "role": "CTO - Space Robotics and AI",
-  "company": "ROVIAL Space",
+  "role": "President",
+  "company": "Socients AI and Robotics",
   "location": "France",
   "branch": "Information Technology",
   "branch_manual": "",
@@ -468,7 +472,7 @@
   "lng": 2.2137,
   "region_pin": true,
   "no_profile": true,
-  "caveat": "JIIT states this degree and role itself, on its alumni page and on its Computer Science department page, rather than a profile he filled in. No LinkedIn profile or photo is on record, so this row shows initials and links to the institute's pages instead.",
+  "caveat": "JIIT states this degree itself, on its alumni page and on its Computer Science department page, rather than a profile he filled in. His own site and two speaking biographies put him now at Socients AI and Robotics as President, in France, with Rovial Space and SoftBank Robotics Europe as earlier posts, so the header follows those rather than the older CTO line. No LinkedIn profile or photo is on record, so this row shows initials and links to the institute's pages instead.",
   "sources": [
    {
     "label": "JIIT alumni page",
@@ -482,8 +486,8 @@
   "branch_label": "Information Technology",
   "branch_group": "Information Technology",
   "updated_at": "2026-12-21T12:51:06+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Amit Kumar Sinha",
@@ -615,8 +619,8 @@
   "out_of_date": true,
   "out_of_date_note": "2005 record, not current",
   "updated_at": "2026-12-21T16:29:05+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Ankur Jain",
@@ -890,8 +894,8 @@
   "branch_label": "Electronics and Communication",
   "branch_group": "Electronics and Electrical",
   "updated_at": "2026-12-21T15:57:41+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Anurag Sethi",
@@ -1011,7 +1015,7 @@
  {
   "name": "Ateeq Khushboo",
   "name_note": "Goes by Khushboo Goyal now. The 2005 placement page lists her under her former name, Ateeq Khushboo, placed with Infosys; the name change comes from her own correction mail of 21 December 2026.",
-  "also_known_as": ["Khushboo Goyal"],
+  "also_known_as": "Khushboo Goyal",
   "name_inferred": false,
   "role": "Senior Consultant",
   "company": "Coforge",
@@ -1127,8 +1131,8 @@
   "lng": 77.5946,
   "region_pin": false,
   "updated_at": "2026-12-21T15:54:38+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Bandan Das",
@@ -1166,8 +1170,8 @@
   "branch_label": "Electronics and Communications",
   "branch_group": "Electronics and Electrical",
   "updated_at": "2026-12-21T15:20:02+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Bhavana Tripathi",
@@ -1321,6 +1325,7 @@
   "lat": 34.0522,
   "lng": -118.2437,
   "region_pin": false,
+  "also_known_as": "Ravikiran Chittum",
   "updated_at": "2026-12-21T15:57:41+05:30",
   "status": "verified",
   "status_label": "Verified"
@@ -1658,8 +1663,8 @@
   "branch_label": "Electronics and Communication",
   "branch_group": "Electronics and Electrical",
   "updated_at": "2026-12-21T15:20:02+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Dr. Rishabh Jain",
@@ -2040,8 +2045,8 @@
    }
   ],
   "updated_at": "2026-12-21T12:51:06+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Isha Jain",
@@ -2095,8 +2100,8 @@
    }
   ],
   "updated_at": "2026-12-21T12:21:40+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Jaya Jha",
@@ -2125,7 +2130,7 @@
  },
  {
   "name": "Juhi Sethi",
-  "name_note": "Her LinkedIn profile runs under the name Juhi Sethi Sharma.",
+  "name_note": "",
   "name_inferred": false,
   "role": "AI Solutions Engineer (Pre Sales)",
   "company": "Microsoft",
@@ -2155,6 +2160,7 @@
   "lat": 32.7792,
   "lng": -96.8089,
   "region_pin": true,
+  "also_known_as": "Juhi Sethi Sharma",
   "updated_at": "2026-12-21T15:57:41+05:30",
   "status": "verified",
   "status_label": "Verified"
@@ -2301,8 +2307,8 @@
    }
   ],
   "updated_at": "2026-12-21T15:20:02+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Kirti Das",
@@ -2331,8 +2337,8 @@
   "branch_label": "Electronics and Communication",
   "branch_group": "Electronics and Electrical",
   "updated_at": "2026-12-21T15:57:41+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Krishnaveni Chitrapu",
@@ -2394,8 +2400,8 @@
   "lng": -74.006,
   "region_pin": true,
   "updated_at": "2026-12-21T15:54:38+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Manish Agarwal",
@@ -2577,8 +2583,8 @@
   "out_of_date": true,
   "out_of_date_note": "2005 record, not current",
   "updated_at": "2026-12-21T12:21:40+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Nakul Saxena",
@@ -2631,8 +2637,8 @@
   "out_of_date": true,
   "out_of_date_note": "2005 record, not current",
   "updated_at": "2026-12-21T16:29:05+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Neelima B",
@@ -2889,7 +2895,7 @@
  },
  {
   "name": "Payal Gupta",
-  "name_note": "Her LinkedIn profile runs under the name Payal Gupta Kaushik.",
+  "name_note": "",
   "name_inferred": false,
   "role": "Cluster Lead",
   "company": "MakeMyTrip",
@@ -2919,6 +2925,7 @@
   "lat": 28.4595,
   "lng": 77.0266,
   "region_pin": false,
+  "also_known_as": "Payal Gupta Kaushik",
   "updated_at": "2026-12-21T12:21:40+05:30",
   "status": "verified",
   "status_label": "Verified"
@@ -2950,8 +2957,8 @@
   "branch_label": "Computer Science",
   "branch_group": "Computer Science",
   "updated_at": "2026-12-21T12:51:06+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Prabhat Mishra",
@@ -3034,8 +3041,8 @@
   "branch_label": "Information Technology",
   "branch_group": "Information Technology",
   "updated_at": "2026-12-21T12:21:40+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Pratap Narayan Pandey",
@@ -3170,8 +3177,8 @@
   "branch_label": "",
   "branch_group": "",
   "updated_at": "2026-12-21T15:57:41+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Pravesh Verma",
@@ -3200,8 +3207,8 @@
    }
   ],
   "updated_at": "2026-12-21T15:20:02+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Prerna Gupta",
@@ -3302,8 +3309,8 @@
   "branch_label": "",
   "branch_group": "",
   "updated_at": "2026-12-21T15:54:38+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Rachana Chokkapu",
@@ -3573,8 +3580,8 @@
   "lng": -97.7474,
   "region_pin": false,
   "updated_at": "2026-12-21T12:21:40+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Richa Sharma",
@@ -3775,8 +3782,8 @@
    }
   ],
   "updated_at": "2026-12-21T12:21:40+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Santoshree Ray",
@@ -4424,8 +4431,8 @@
   "branch_label": "Information Technology",
   "branch_group": "Information Technology",
   "updated_at": "2026-12-21T15:20:02+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Tulika Girdhar",
@@ -4705,8 +4712,8 @@
   "out_of_date": true,
   "out_of_date_note": "2005 record, not current",
   "updated_at": "2026-12-21T12:51:06+05:30",
-  "status": "out_of_date",
-  "status_label": "Out of date"
+  "status": "unverified",
+  "status_label": "Unverified"
  },
  {
   "name": "Vijayanand Chokkapu",
@@ -4798,8 +4805,8 @@
   "lng": -123.1207,
   "region_pin": true,
   "updated_at": "2026-12-21T15:54:38+05:30",
-  "status": "unverified",
-  "status_label": "Unverified"
+  "status": "verified",
+  "status_label": "Verified"
  },
  {
   "name": "Vineet Bhardwaj",
