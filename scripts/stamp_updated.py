@@ -51,16 +51,24 @@ def last_change_per_row(path, key=None):
 
 
 def status_for(row, person):
-    sources = " ".join(str(s.get("label", "")) for s in (row.get("sources") or []) if isinstance(s, dict)).lower()
+    """Status follows whatever the row's current role rests on.
+
+    LinkedIn is the primary source and everything else is secondary, so:
+      - a current role confirmed from the person's own profile is verified
+      - a current role from anything else is unverified
+      - out of date is only for a row with no current role at all, where the
+        placement record is the whole of what we know
+    """
+    timeline = (person or {}).get("timeline") or []
+    has_current = any(
+        t.get("kind") == "work" and str(t.get("to", "")).lower() == "now" for t in timeline
+    )
     career_status = (person or {}).get("status", "")
-    if career_status == "record":
+    if not has_current and career_status == "record":
         return "out_of_date", "Out of date"
-    if "copy" in sources:
-        return "unverified", "Unverified"
-    if "linkedin profile" in sources or row.get("photo_source") in ("licdn", "socialtap.dev") or row.get("branch_source") == "profile":
+    if career_status == "confirmed":
         return "verified", "Verified"
     return "unverified", "Unverified"
-
 
 
 def span(text, name):
@@ -113,6 +121,7 @@ def put_fields(text, name, row):
               % (json.dumps(row["updated_at"]), json.dumps(row["status"]), json.dumps(row["status_label"])))
     obj = obj[: obj.rstrip().rfind("}")].rstrip() + fields + "}"
     return text[:lo] + obj + text[hi:]
+
 
 
 def main():
