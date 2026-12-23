@@ -4269,108 +4269,108 @@
   "last_source": "JIIT's list of the 2001-2005 batch, name and branch (official record)"
  },
   {
-    "id": "kree2enc9a",
-    "name": "Ashish Raina",
-    "name_note": "",
-    "name_inferred": false,
-    "role": "Senior Director",
-    "company": "EY-Parthenon",
-    "location": "Atlanta, Georgia, United States",
-    "branch": "Information Technology",
-    "branch_manual": "",
-    "branch_source": "profile",
-    "profile_url": "https://linkedin.com/in/ashish-raina1",
-    "photo_url": "/photos/kree2enc9a.jpg",
-    "photo_source": "licdn",
-    "no_profile": false,
-    "caveat": "Branch from their own LinkedIn profile: the education section reads \"B.Tech, Information Technology at Jaypee University of Information Technology 2001 - 2005\". The 2005 placement page lists them as placed with vCustomer.",
-    "sources": [
-      {
-        "label": "JIIT campus placement page, 2005 batch (archived)",
-        "url": "https://web.archive.org/web/20060411181931/http://www.jiit.ac.in:80/jiit/files/student_placement.htm"
-      },
-      {
-        "label": "LinkedIn profile",
-        "url": "https://linkedin.com/in/ashish-raina1"
-      }
-    ],
-    "branch_label": "Information Technology",
-    "branch_group": "Information Technology",
-    "out_of_date_note": "",
-    "lat": 33.7489,
-    "lng": -84.39,
-    "region_pin": false,
-    "career_status": "confirmed",
-    "current": {
-      "co": "EY-Parthenon",
-      "from": "2021-05"
+  "id": "kree2enc9a",
+  "name": "Ashish Raina",
+  "name_note": "",
+  "name_inferred": false,
+  "role": "Senior Director",
+  "company": "EY-Parthenon",
+  "location": "Atlanta, Georgia, United States",
+  "branch": "Information Technology",
+  "branch_manual": "",
+  "branch_source": "profile",
+  "profile_url": "https://linkedin.com/in/ashish-raina1",
+  "photo_url": "/photos/kree2enc9a.jpg",
+  "photo_source": "licdn",
+  "no_profile": false,
+  "caveat": "Branch from their own LinkedIn profile: the education section reads \"B.Tech, Information Technology at Jaypee University of Information Technology 2001 - 2005\". The 2005 placement page lists them as placed with vCustomer.",
+  "sources": [
+    {
+      "label": "JIIT campus placement page, 2005 batch (archived)",
+      "url": "https://web.archive.org/web/20060411181931/http://www.jiit.ac.in:80/jiit/files/student_placement.htm"
     },
-    "timeline": [
-      {
-        "kind": "work",
-        "co": "EY-Parthenon",
-        "qual": "Senior Director",
-        "field": "",
-        "from": "2021-05",
-        "to": "now"
-      },
-      {
-        "kind": "work",
-        "co": "EY-Parthenon",
-        "qual": "Director",
-        "field": "",
-        "from": "2019-07",
-        "to": "2021-05"
-      },
-      {
-        "kind": "work",
-        "co": "EY",
-        "qual": "Manager",
-        "field": "",
-        "from": "2015-11",
-        "to": "2019-07"
-      },
-      {
-        "kind": "work",
-        "co": "CSC",
-        "qual": "Senior Professional: Management Analyst",
-        "field": "",
-        "from": "2010-11",
-        "to": "2015-11"
-      },
-      {
-        "kind": "work",
-        "co": "HCLTech",
-        "qual": "Deputy Manager - Service Delivery",
-        "field": "",
-        "from": "2007-04",
-        "to": "2010-10"
-      },
-      {
-        "kind": "education",
-        "co": "International Institute of Information Technology, Pune",
-        "qual": "MBA",
-        "field": "Advance Information Systems",
-        "from": "2005",
-        "to": "2007",
-        "source": "profile"
-      },
-      {
-        "kind": "education",
-        "co": "Jaypee Institute of Information Technology",
-        "qual": "B.Tech",
-        "field": "Information Technology",
-        "from": "2001",
-        "to": "2005",
-        "source": "record",
-        "closing": true
-      }
-    ],
-  "updated_at": "2026-12-21T15:57:41+05:30",
+    {
+      "label": "LinkedIn profile",
+      "url": "https://linkedin.com/in/ashish-raina1"
+    }
+  ],
+  "branch_label": "Information Technology",
+  "branch_group": "Information Technology",
+  "out_of_date_note": "",
+  "lat": 33.7489,
+  "lng": -84.39,
+  "region_pin": false,
+  "career_status": "confirmed",
+  "current": {
+    "co": "EY-Parthenon",
+    "from": "2021-05"
+  },
+  "timeline": [
+    {
+      "kind": "work",
+      "co": "EY-Parthenon",
+      "qual": "Senior Director",
+      "field": "",
+      "from": "2021-05",
+      "to": "now"
+    },
+    {
+      "kind": "work",
+      "co": "EY-Parthenon",
+      "qual": "Director",
+      "field": "",
+      "from": "2019-07",
+      "to": "2021-05"
+    },
+    {
+      "kind": "work",
+      "co": "EY",
+      "qual": "Manager",
+      "field": "",
+      "from": "2015-11",
+      "to": "2019-07"
+    },
+    {
+      "kind": "work",
+      "co": "CSC",
+      "qual": "Senior Professional: Management Analyst",
+      "field": "",
+      "from": "2010-11",
+      "to": "2015-11"
+    },
+    {
+      "kind": "work",
+      "co": "HCLTech",
+      "qual": "Deputy Manager - Service Delivery",
+      "field": "",
+      "from": "2007-04",
+      "to": "2010-10"
+    },
+    {
+      "kind": "education",
+      "co": "International Institute of Information Technology, Pune",
+      "qual": "MBA",
+      "field": "Advance Information Systems",
+      "from": "2005",
+      "to": "2007",
+      "source": "profile"
+    },
+    {
+      "kind": "education",
+      "co": "Jaypee Institute of Information Technology",
+      "qual": "B.Tech",
+      "field": "Information Technology",
+      "from": "2001",
+      "to": "2005",
+      "source": "record",
+      "closing": true
+    }
+  ],
+  "updated_at": "2026-12-23T18:07:00+05:30",
   "status": "verified",
   "status_label": "Verified",
   "last_source": ""
- },
+},
   {
     "id": "pxe4bv5y4b",
     "name": "Ashish Shukla",
