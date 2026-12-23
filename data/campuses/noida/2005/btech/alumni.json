@@ -6728,121 +6728,121 @@
   "last_source": "JIIT's list of the 2001-2005 batch, name and branch (official record)"
  },
   {
-    "id": "sx3p47wsja",
-    "name": "Dushyant Maheshwari",
-    "name_note": "Their profile displays only \"Dush M\"; the surname comes from the 2005 batch record, and their career matches it stop for stop. Their profile also files this B.Tech under LinkedIn's Jaypee University of Information Technology page rather than the JIIT Noida one, and is counted here because Waknaghat opened in 2002 and could not have a 2001-2005 batch. Their education entry notes they were among the top 20 students of the batch.",
-    "name_inferred": false,
-    "role": "Senior .Net/AWS Engineer (Contract)",
-    "company": "Sportsbet",
-    "location": "Melbourne, Australia",
-    "branch": "Electronics and Communication",
-    "branch_manual": "",
-    "branch_source": "profile",
-    "profile_url": "https://www.linkedin.com/in/dushyanm",
-    "photo_url": "/photos/sx3p47wsja.jpg",
-    "photo_source": "licdn",
-    "lat": -37.8136,
-    "lng": 144.9631,
-    "region_pin": false,
-    "no_profile": false,
-    "caveat": "Merged from a second row filed as Dushyant Maheshwari on the institute's placement record: that record lists them under Electronics and Communication as placed with Nature Soft, and the profile's first stop is Nature-Soft from January 2005 to July 2006, followed by HCL from July 2006 to December 2007, the same employers and months.",
-    "sources": [],
-    "branch_label": "Electronics and Communication",
-    "branch_group": "Electronics and Electrical",
-    "career_status": "confirmed",
-    "current": {
+  "id": "sx3p47wsja",
+  "name": "Dushyant Maheshwari",
+  "name_note": "Their profile displays only \"Dush M\"; the surname comes from the 2005 batch record, and their career matches it stop for stop. Their profile also files this B.Tech under LinkedIn's Jaypee University of Information Technology page rather than the JIIT Noida one, and is counted here because Waknaghat opened in 2002 and could not have a 2001-2005 batch. Their education entry notes they were among the top 20 students of the batch.",
+  "name_inferred": false,
+  "role": "Senior .Net/AWS Engineer (Contract)",
+  "company": "Sportsbet",
+  "location": "Melbourne, Australia",
+  "branch": "Electronics and Communication",
+  "branch_manual": "",
+  "branch_source": "profile",
+  "profile_url": "https://www.linkedin.com/in/dushyanm",
+  "photo_url": "/photos/sx3p47wsja.jpg",
+  "photo_source": "licdn",
+  "lat": -37.8136,
+  "lng": 144.9631,
+  "region_pin": false,
+  "no_profile": false,
+  "caveat": "Merged from a second row filed as Dushyant Maheshwari on the institute's placement record: that record lists them under Electronics and Communication as placed with Nature Soft, and the profile's first stop is Nature-Soft from January 2005 to July 2006, followed by HCL from July 2006 to December 2007, the same employers and months.",
+  "sources": [],
+  "branch_label": "Electronics and Communication",
+  "branch_group": "Electronics and Electrical",
+  "career_status": "confirmed",
+  "current": {
+    "co": "Sportsbet",
+    "from": "2018-03"
+  },
+  "timeline": [
+    {
+      "kind": "work",
       "co": "Sportsbet",
-      "from": "2018-03"
+      "qual": "Senior .Net/AWS Engineer (Contract)",
+      "field": "",
+      "from": "2018-03",
+      "to": "now"
     },
-    "timeline": [
-      {
-        "kind": "work",
-        "co": "Sportsbet",
-        "qual": "Senior .Net/AWS Engineer (Contract)",
-        "field": "",
-        "from": "2018-03",
-        "to": "now"
-      },
-      {
-        "kind": "work",
-        "co": "dunnhumby",
-        "qual": "Technical Lead .Net - Shelf Review",
-        "field": "",
-        "from": "2015-09",
-        "to": "2018-01"
-      },
-      {
-        "kind": "work",
-        "co": "dunnhumby",
-        "qual": "Technical Lead .Net - dhBAR",
-        "field": "",
-        "from": "2014-04",
-        "to": "2015-09"
-      },
-      {
-        "kind": "work",
-        "co": "dunnhumby",
-        "qual": ".Net Consultant",
-        "field": "",
-        "from": "2013-02",
-        "to": "2014-03"
-      },
-      {
-        "kind": "work",
-        "co": "dunnhumby",
-        "qual": "Application Manager",
-        "field": "",
-        "from": "2011-07",
-        "to": "2013-01"
-      },
-      {
-        "kind": "work",
-        "co": "dunnhumby",
-        "qual": "Senior Developer",
-        "field": "",
-        "from": "2010-07",
-        "to": "2011-07"
-      },
-      {
-        "kind": "work",
-        "co": "CPA Global",
-        "qual": "Senior Software Engineer",
-        "field": "",
-        "from": "2008-01",
-        "to": "2010-07"
-      },
-      {
-        "kind": "work",
-        "co": "HCLTech",
-        "qual": "Associate Consultant",
-        "field": "",
-        "from": "2006-07",
-        "to": "2007-12"
-      },
-      {
-        "kind": "work",
-        "co": "Nature-Soft",
-        "qual": "Associate - Technical Project",
-        "field": "",
-        "from": "2005-01",
-        "to": "2006-07"
-      },
-      {
-        "kind": "education",
-        "co": "Jaypee Institute of Information Technology",
-        "qual": "B.Tech",
-        "field": "Electronics and Communication",
-        "from": "2001",
-        "to": "2005",
-        "source": "record",
-        "closing": true
-      }
-    ],
-  "updated_at": "2026-12-21T19:54:04+05:30",
+    {
+      "kind": "work",
+      "co": "dunnhumby",
+      "qual": "Technical Lead .Net - Shelf Review",
+      "field": "",
+      "from": "2015-09",
+      "to": "2018-01"
+    },
+    {
+      "kind": "work",
+      "co": "dunnhumby",
+      "qual": "Technical Lead .Net - dhBAR",
+      "field": "",
+      "from": "2014-04",
+      "to": "2015-09"
+    },
+    {
+      "kind": "work",
+      "co": "dunnhumby",
+      "qual": ".Net Consultant",
+      "field": "",
+      "from": "2013-02",
+      "to": "2014-03"
+    },
+    {
+      "kind": "work",
+      "co": "dunnhumby",
+      "qual": "Application Manager",
+      "field": "",
+      "from": "2011-07",
+      "to": "2013-01"
+    },
+    {
+      "kind": "work",
+      "co": "dunnhumby",
+      "qual": "Senior Developer",
+      "field": "",
+      "from": "2010-07",
+      "to": "2011-07"
+    },
+    {
+      "kind": "work",
+      "co": "CPA Global",
+      "qual": "Senior Software Engineer",
+      "field": "",
+      "from": "2008-01",
+      "to": "2010-07"
+    },
+    {
+      "kind": "work",
+      "co": "HCLTech",
+      "qual": "Associate Consultant",
+      "field": "",
+      "from": "2006-07",
+      "to": "2007-12"
+    },
+    {
+      "kind": "work",
+      "co": "Nature-Soft",
+      "qual": "Associate - Technical Project",
+      "field": "",
+      "from": "2005-01",
+      "to": "2006-07"
+    },
+    {
+      "kind": "education",
+      "co": "Jaypee Institute of Information Technology",
+      "qual": "B.Tech",
+      "field": "Electronics and Communication",
+      "from": "2001",
+      "to": "2005",
+      "source": "record",
+      "closing": true
+    }
+  ],
+  "updated_at": "2026-12-23T18:07:00+05:30",
   "status": "verified",
   "status_label": "Verified",
   "last_source": ""
- },
+},
   {
     "id": "798ooiyrkm",
     "name": "Ehsan Ali",
